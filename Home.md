@@ -1,0 +1,3 @@
+Welcome to the Chess-Game wiki!
+
+The chess game now supports networking on a localhost, which requires a couple of steps to get running. Initially, the server class must be run, in order to create a socket for the clients to connect to. After that, the white client and black client must be run, so that both respective sides of the chess board are represented. After all of these actions are taken, the game will be modified over the network and reflected in the JavaFX GUI's associated with both clients. Every move will be tracked, where moves are made by clicking a piece and another space with a designated teal circle.
